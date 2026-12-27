@@ -55,5 +55,9 @@ One `$19` one-time offline key (`PPPRO-XXXX-XXXX-XXXX`, zero subscription) unloc
 - **Zero Dependencies**: Pure Node.js (`>= 18`), zero third-party packages.
 - **100% Local & Offline**: Zero network requests, zero telemetry, zero external servers.
 
+
+## Glama MCP Directory & Online Inspector
+Browse `promptpack-mcp` tools, quality score, and test online via [Glama MCP Servers](https://glama.ai/mcp/servers) and [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Support
 Contact **PerryZ Studio** at `perryzhang6006@gmail.com`.
