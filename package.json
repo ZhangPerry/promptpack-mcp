@@ -1,0 +1,39 @@
+{
+  "name": "promptpack-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.zhangperry/promptpack-mcp",
+  "description": "Offline MCP server for LLM context bundling, secret/PII redaction, CSV SKU auditing, and lossless XLSX export.",
+  "license": "MIT",
+  "author": "PerryZ <perryzhang6006@gmail.com>",
+  "bin": {
+    "promptpack-mcp": "./bin/promptpack-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "llm",
+    "prompt",
+    "context-bundler",
+    "secret-redaction",
+    "csv",
+    "sku",
+    "xlsx",
+    "offline"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZhangPerry/promptpack-mcp.git"
+  },
+  "homepage": "https://github.com/ZhangPerry/promptpack-mcp#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
