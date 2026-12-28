@@ -1,5 +1,7 @@
 # PromptPack & SKU Guard MCP (`promptpack-mcp`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/zhangperry/promptpack-mcp)
+
 A zero-dependency, **100% offline** Model Context Protocol (MCP) stdio server for **VS Code, Cursor, Windsurf, and Claude Desktop**. Bundle local files into clean LLM prompts, redact API keys and PII before they leave your machine, audit CSV/TSV files for Excel SKU corruption traps, and export lossless `.xlsx` workbooks.
 
 ## Quick Setup (VS Code / Cursor / Claude Desktop)
