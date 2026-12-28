@@ -1,7 +1,7 @@
 {
   "name": "promptpack-mcp",
-  "version": "1.0.0",
-  "mcpName": "io.github.zhangperry/promptpack-mcp",
+  "version": "1.0.1",
+  "mcpName": "io.github.ZhangPerry/promptpack-mcp",
   "description": "Offline MCP server for LLM context bundling, secret/PII redaction, CSV SKU auditing, and lossless XLSX export.",
   "license": "MIT",
   "author": "PerryZ <perryzhang6006@gmail.com>",

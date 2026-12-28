@@ -1,18 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zhangperry/promptpack-mcp",
-  "title": "PromptPack & SKU Guard MCP",
+  "name": "io.github.ZhangPerry/promptpack-mcp",
+  "title": "PromptPack and SKU Guard MCP",
   "description": "Offline MCP server to bundle prompts, redact secrets/PII, audit CSV SKUs, and export lossless XLSX.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/ZhangPerry/promptpack-mcp",
     "source": "github"
   },
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "promptpack-mcp",
-      "version": "1.0.0",
+      "registryType": "oci",
+      "identifier": "ghcr.io/zhangperry/promptpack-mcp:1.0.1",
       "transport": {
         "type": "stdio"
       },
